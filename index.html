@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alpine Restaurant & Rooftop | Family Dining & Rooftop Restaurant in Patna</title>
+  <meta name="description"
+    content="Book a table at Alpine Restaurant & Rooftop in Kankarbagh, Patna. Family dining, rooftop ambience, celebration-ready seating, fast WhatsApp booking, and easy call support." />
+  <meta name="keywords"
+    content="Alpine Restaurant, Alpine Rooftop, Patna restaurant, family dining Patna, rooftop restaurant Patna, Kankarbagh restaurant" />
+  <meta name="theme-color" content="#f7f1e7" />
+  <meta property="og:title" content="Alpine Restaurant & Rooftop" />
+  <meta property="og:description"
+    content="Mobile-first family dining experience with quick call, WhatsApp booking, premium ambience, and rooftop-ready seating in Patna." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/dining-hall.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: "#f7f1e7",
+            cream: "#fffaf2",
+            sand: "#e7d2ac",
+            olive: "#4f6f4f",
+            gold: "#c89a46",
+            rust: "#8e433d",
+            ink: "#1f1f1f",
+            cocoa: "#60463f",
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', "serif"],
+            sans: ['"Manrope"', "sans-serif"],
+          },
+          boxShadow: {
+            soft: "0 18px 45px rgba(96, 70, 63, 0.12)",
+            lift: "0 20px 52px rgba(31, 31, 31, 0.16)",
+          },
+          backgroundImage: {
+            pageGlow:
+              "radial-gradient(circle at top left, rgba(200,154,70,0.20), transparent 28%), radial-gradient(circle at bottom right, rgba(79,111,79,0.16), transparent 26%)",
+            heroMesh:
+              "linear-gradient(135deg, rgba(255,250,242,0.95), rgba(231,210,172,0.58)), radial-gradient(circle at top right, rgba(200,154,70,0.30), transparent 26%)",
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        linear-gradient(180deg, rgba(247, 241, 231, 0.98), rgba(255, 250, 242, 0.96)),
+        radial-gradient(circle at top, rgba(200, 154, 70, 0.18), transparent 30%),
+        #f7f1e7;
+    }
+
+    body.menu-open,
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    .section-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition:
+        opacity 650ms ease,
+        transform 650ms ease;
+    }
+
+    .section-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .drawer-open #mobile-drawer {
+      transform: translateX(0);
+    }
+
+    .drawer-open #drawer-backdrop {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .gallery-open #gallery-modal {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .gallery-open #gallery-panel {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .menu-chip[aria-pressed="true"] {
+      background: linear-gradient(135deg, #1f1f1f, #8e433d);
+      border-color: transparent;
+      color: #fffaf2;
+      box-shadow: 0 16px 32px rgba(142, 67, 61, 0.24);
+    }
+  </style>
+
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Alpine Restaurant & Rooftop",
+        "image": [
+          "assets/dining-hall.png",
+          "assets/lounge-booths.png",
+          "assets/bar-backdrop.png"
+        ],
+        "telephone": "+91 79707 25222",
+        "priceRange": "₹₹",
+        "servesCuisine": ["Chinese", "Biryani", "North Indian", "Continental"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1st Floor, Meera Complex, PC Colony, Near Chandan Automobile, Kankarbagh",
+          "addressLocality": "Patna",
+          "addressRegion": "Bihar",
+          "addressCountry": "IN"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.5",
+          "ratingCount": "277"
+        }
+      }
+    </script>
+</head>
+
+<body class="font-sans text-ink antialiased">
+  <div class="min-h-screen overflow-x-hidden bg-pageGlow pb-24 md:pb-0">
+    <!-- Mobile-first sticky header with a compact CTA and drawer navigation -->
+    <header class="sticky top-0 z-50 border-b border-gold/15 bg-cream/90 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
+        <a href="#home" class="min-w-0 flex-1">
+          <span class="flex items-center gap-3">
+            <span
+              class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-sand to-gold/70 shadow-soft">
+              <img src="assets/tiger-mark.png" alt="Alpine Restaurant emblem" class="h-8 w-8 object-contain" />
+            </span>
+            <span class="min-w-0">
+              <span class="block truncate font-display text-[1.65rem] font-semibold leading-none text-ink">Alpine</span>
+              <span class="block truncate text-[0.62rem] font-extrabold uppercase tracking-[0.28em] text-olive">
+                Restaurant & Rooftop
+              </span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden items-center gap-6 text-sm font-bold text-ink/80 lg:flex">
+          <a href="#about" class="transition hover:text-rust">About</a>
+          <a href="#menu" class="transition hover:text-rust">Menu</a>
+          <a href="#gallery" class="transition hover:text-rust">Gallery</a>
+          <a href="#reviews" class="transition hover:text-rust">Reviews</a>
+          <a href="#contact" class="transition hover:text-rust">Contact</a>
+        </nav>
+
+        <div class="hidden items-center gap-3 lg:flex">
+          <a href="tel:+917970725222"
+            class="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/10 px-5 py-3 text-sm font-extrabold text-ink transition hover:border-rust/30 hover:text-rust">
+            Call Now
+          </a>
+          <a href="https://wa.me/917970725222?text=Hello%20Alpine%20Restaurant%20%26%20Rooftop%2C%20I%20want%20to%20book%20a%20table."
+            class="inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-5 py-3 text-sm font-extrabold text-white shadow-soft transition hover:bg-rust"
+            target="_blank" rel="noopener">
+            WhatsApp Booking
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 lg:hidden">
+          <a href="tel:+917970725222"
+            class="inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-4 py-3 text-sm font-extrabold text-white shadow-soft">
+            Call
+          </a>
+          <button id="menu-toggle" type="button"
+            class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-ink/10 bg-white text-ink shadow-soft"
+            aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="drawer-root" class="pointer-events-none fixed inset-0 z-[60] lg:hidden">
+      <button id="drawer-backdrop" type="button"
+        class="pointer-events-none absolute inset-0 bg-ink/50 opacity-0 transition duration-300"
+        aria-label="Close menu"></button>
+      <aside id="mobile-drawer"
+        class="absolute right-0 top-0 h-full w-[86vw] max-w-sm translate-x-full border-l border-gold/15 bg-cream px-5 pb-8 pt-5 shadow-lift transition duration-300 ease-out"
+        aria-hidden="true">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <p class="font-display text-3xl font-semibold text-ink">Alpine</p>
+            <p class="text-xs font-extrabold uppercase tracking-[0.24em] text-olive">Book fast from your phone</p>
+          </div>
+          <button id="menu-close" type="button"
+            class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-ink/10 bg-white text-ink"
+            aria-label="Close menu">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="mt-6 rounded-[1.75rem] bg-gradient-to-br from-sand/65 to-gold/30 p-4">
+          <p class="text-sm font-bold uppercase tracking-[0.18em] text-rust">Quick action</p>
+          <p class="mt-2 text-sm leading-6 text-ink/75">Call for instant confirmation or send your booking details on
+            WhatsApp.</p>
+          <div class="mt-4 grid gap-3">
+            <a href="tel:+917970725222"
+              class="inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-4 py-3 text-sm font-extrabold text-white">
+              Call Now
+            </a>
+            <a href="https://wa.me/917970725222?text=Hello%20Alpine%20Restaurant%20%26%20Rooftop%2C%20I%20want%20to%20book%20a%20table."
+              class="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/10 bg-white px-4 py-3 text-sm font-extrabold text-ink"
+              target="_blank" rel="noopener">
+              Book on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <nav class="mt-8 grid gap-2 text-base font-bold text-ink">
+          <a href="#about" class="mobile-link rounded-2xl px-4 py-4 transition hover:bg-sand/30">About</a>
+          <a href="#highlights" class="mobile-link rounded-2xl px-4 py-4 transition hover:bg-sand/30">Highlights</a>
+          <a href="#menu" class="mobile-link rounded-2xl px-4 py-4 transition hover:bg-sand/30">Menu</a>
+          <a href="#gallery" class="mobile-link rounded-2xl px-4 py-4 transition hover:bg-sand/30">Gallery</a>
+          <a href="#reservation" class="mobile-link rounded-2xl px-4 py-4 transition hover:bg-sand/30">Reserve</a>
+          <a href="#contact" class="mobile-link rounded-2xl px-4 py-4 transition hover:bg-sand/30">Contact</a>
+        </nav>
+
+        <div class="mt-8 rounded-[1.75rem] border border-gold/15 bg-white p-4">
+          <p class="text-sm font-bold uppercase tracking-[0.18em] text-olive">Visit</p>
+          <p class="mt-2 text-sm leading-6 text-ink/75">1st Floor, Meera Complex, PC Colony, Kankarbagh, Patna</p>
+          <p class="mt-3 text-sm font-semibold text-ink">Daily: 12:30 PM to 11:30 PM</p>
+        </div>
+      </aside>
+    </div>
+
+    <main id="home">
+      <!-- Mobile-first responsive hero: Concise text on phone, full version on desktop -->
+      <section class="relative overflow-hidden">
+        <div class="absolute inset-0 bg-heroMesh"></div>
+        <div class="relative mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-10 lg:px-8 lg:py-14">
+          <div class="grid items-start gap-5 lg:grid-cols-[1.02fr_0.98fr] lg:gap-10">
+            <!-- Mobile: Image first / Desktop: Text first -->
+            <div class="section-reveal order-1 lg:order-2">
+              <div
+                class="overflow-hidden rounded-[1.5rem] sm:rounded-[2rem] border border-gold/20 bg-white/70 p-1.5 sm:p-2 shadow-lift">
+                <div class="relative overflow-hidden rounded-[1.25rem] sm:rounded-[1.5rem]">
+                  <img src="assets/dining-hall.png" alt="Main dining hall at Alpine Restaurant & Rooftop"
+                    class="h-[14rem] w-full object-cover sm:h-[23rem] lg:h-[31rem]" fetchpriority="high" />
+                  <!-- Mobile: Compact overlay / Desktop: Full overlay -->
+                  <div
+                    class="absolute inset-x-2 sm:inset-x-3 bottom-2 sm:bottom-3 rounded-[1rem] sm:rounded-[1.4rem] bg-gradient-to-r from-ink/90 to-ink/70 p-3 sm:p-4 shadow-soft backdrop-blur-sm sm:backdrop-blur-md sm:bg-cream/88">
+                    <div class="flex items-center justify-between gap-2 sm:gap-3">
+                      <div>
+                        <p
+                          class="text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] text-gold sm:text-olive">
+                          Now open</p>
+                        <p class="mt-0.5 sm:mt-1 font-display text-lg sm:text-2xl font-semibold text-white sm:text-ink">
+                          Bright & celebration-ready</p>
+                      </div>
+                      <span
+                        class="inline-flex min-h-9 sm:min-h-12 shrink-0 items-center justify-center rounded-full bg-gold sm:bg-ink px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm font-extrabold text-ink sm:text-white">
+                        <span class="sm:hidden">4.5★</span>
+                        <span class="hidden sm:inline">Family Friendly</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile: Content second / Desktop: Content first -->
+            <div class="section-reveal order-2 lg:order-1">
+              <!-- Mobile: Compact badge / Desktop: Full badge -->
+              <span
+                class="inline-flex rounded-full border border-gold/25 bg-white/80 px-3 py-1.5 text-[0.6rem] font-extrabold uppercase tracking-[0.2em] text-olive shadow-soft sm:text-[0.68rem] sm:px-4 sm:py-2 sm:tracking-[0.24em]">
+                <span class="sm:hidden">Rooftop • Kankarbagh</span>
+                <span class="hidden sm:inline">Family Dining • Rooftop Ambience • Fast Booking</span>
+              </span>
+
+              <!-- Mobile: Ultra-short headline / Desktop: Full headline -->
+              <h1 class="mt-3 sm:mt-4 max-w-3xl font-display font-semibold leading-[1.05] sm:leading-[0.98] text-ink">
+                <!-- Mobile version -->
+                <span class="block text-[1.85rem] sm:hidden">
+                  Alpine Restaurant<br />
+                  <span class="text-gold">& Rooftop</span>
+                </span>
+                <!-- Desktop version -->
+                <span class="hidden sm:block text-4xl lg:text-5xl xl:text-[4rem]">
+                  Premium dining in Patna that feels easy to book from your phone.
+                </span>
+              </h1>
+
+              <!-- Mobile: One-line description / Desktop: Full paragraph -->
+              <p
+                class="mt-2.5 sm:mt-4 max-w-2xl text-sm leading-6 text-ink/75 sm:text-base sm:leading-7 lg:text-lg lg:leading-8">
+                <span class="sm:hidden">Family dining with quick booking. Call or WhatsApp.</span>
+                <span class="hidden sm:inline">
+                  Alpine Restaurant & Rooftop is built for family meals, celebration dinners, couples, and group plans
+                  with quick call support, WhatsApp booking, and a polished space that still feels warm and welcoming.
+                </span>
+              </p>
+
+              <!-- Mobile: Stacked CTAs with better touch targets -->
+              <div class="mt-4 grid gap-2 sm:mt-6 sm:gap-3 sm:max-w-xl sm:grid-cols-2">
+                <a href="https://wa.me/917970725222?text=Hello%20Alpine%20Restaurant%20%26%20Rooftop%2C%20I%20want%20to%20book%20a%20table."
+                  class="inline-flex min-h-11 sm:min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-white shadow-soft transition hover:bg-rust"
+                  target="_blank" rel="noopener">
+                  <span class="sm:hidden">Book Table</span>
+                  <span class="hidden sm:inline">Book on WhatsApp</span>
+                </a>
+                <a href="tel:+917970725222"
+                  class="inline-flex min-h-11 sm:min-h-12 w-full items-center justify-center rounded-full border border-ink/10 bg-white px-5 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-ink shadow-soft transition hover:border-rust/30 hover:text-rust">
+                  Call Now
+                </a>
+              </div>
+
+              <!-- Mobile: Compact quick stats row -->
+              <div class="mt-4 flex items-center gap-3 sm:hidden">
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-ink">
+                  <span class="text-gold">★</span> 4.5
+                </span>
+                <span class="h-1 w-1 rounded-full bg-gold/60"></span>
+                <span class="text-sm font-semibold text-ink/70">277+ reviews</span>
+                <span class="h-1 w-1 rounded-full bg-gold/60"></span>
+                <span class="text-sm font-semibold text-ink/70">12:30-11:30 PM</span>
+              </div>
+
+              <!-- Desktop: Full stats grid -->
+              <div class="hidden sm:mt-6 sm:grid sm:grid-cols-3 sm:gap-3 text-sm font-semibold text-ink/80">
+                <div class="rounded-[1.5rem] border border-white/70 bg-white/75 p-4 shadow-soft">
+                  <p class="text-2xl font-extrabold text-ink">4.5<span class="text-gold">★</span></p>
+                  <p class="mt-1 text-sm leading-6">Top rated</p>
+                </div>
+                <div class="rounded-[1.5rem] border border-white/70 bg-white/75 p-4 shadow-soft">
+                  <p class="text-2xl font-extrabold text-ink">277+</p>
+                  <p class="mt-1 text-sm leading-6">Reviews</p>
+                </div>
+                <div class="rounded-[1.5rem] border border-white/70 bg-white/75 p-4 shadow-soft">
+                  <p class="text-2xl font-extrabold text-ink">12-11</p>
+                  <p class="mt-1 text-sm leading-6">Daily open</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-y border-gold/15 bg-gradient-to-r from-sand/40 via-cream to-sand/25">
+        <div
+          class="mx-auto grid max-w-7xl gap-3 sm:gap-4 px-4 py-5 sm:py-6 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+          <div
+            class="rounded-[1.25rem] sm:rounded-[1.5rem] bg-white/70 p-3.5 sm:p-4 shadow-soft flex flex-col gap-1 sm:gap-0">
+            <p
+              class="text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+              Fast action</p>
+            <p class="mt-1 sm:mt-2 text-sm sm:text-base font-bold leading-5 sm:leading-6 text-ink">Call or WhatsApp
+              without hunting for the contact details.</p>
+          </div>
+          <div
+            class="rounded-[1.25rem] sm:rounded-[1.5rem] bg-white/70 p-3.5 sm:p-4 shadow-soft flex flex-col gap-1 sm:gap-0">
+            <p
+              class="text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+              For families</p>
+            <p class="mt-1 sm:mt-2 text-sm sm:text-base font-bold leading-5 sm:leading-6 text-ink">Comfortable seating
+              and a clean, easy dining environment.</p>
+          </div>
+          <div
+            class="rounded-[1.25rem] sm:rounded-[1.5rem] bg-white/70 p-3.5 sm:p-4 shadow-soft flex flex-col gap-1 sm:gap-0">
+            <p
+              class="text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+              For celebrations</p>
+            <p class="mt-1 sm:mt-2 text-sm sm:text-base font-bold leading-5 sm:leading-6 text-ink">Rooftop-ready
+              ambience for birthdays, meetups, and date nights.</p>
+          </div>
+          <div
+            class="rounded-[1.25rem] sm:rounded-[1.5rem] bg-white/70 p-3.5 sm:p-4 shadow-soft flex flex-col gap-1 sm:gap-0">
+            <p
+              class="text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+              For groups</p>
+            <p class="mt-1 sm:mt-2 text-sm sm:text-base font-bold leading-5 sm:leading-6 text-ink">Multi-cuisine menu
+              that works for mixed veg and non-veg tables.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+        <div class="grid gap-6 sm:gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-12">
+          <div class="section-reveal order-2 grid gap-3 sm:gap-4 sm:grid-cols-2 lg:order-1">
+            <div
+              class="overflow-hidden rounded-[1.5rem] sm:rounded-[1.75rem] border border-gold/15 bg-white p-1.5 sm:p-2 shadow-soft">
+              <img src="assets/lounge-booths.png" alt="Luxury booth seating at Alpine Restaurant"
+                class="h-48 sm:h-64 w-full rounded-[1.1rem] sm:rounded-[1.25rem] object-cover" loading="lazy" />
+            </div>
+            <div
+              class="overflow-hidden rounded-[1.5rem] sm:rounded-[1.75rem] border border-gold/15 bg-white p-1.5 sm:p-2 shadow-soft">
+              <img src="assets/neon-corner.png" alt="Decorative corner and lighting inside Alpine Restaurant"
+                class="h-48 sm:h-64 w-full rounded-[1.1rem] sm:rounded-[1.25rem] object-cover" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="section-reveal order-1 lg:order-2">
+            <span
+              class="inline-flex rounded-full border border-olive/10 bg-olive/10 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+              <span class="sm:hidden">About</span>
+              <span class="hidden sm:inline">About Alpine</span>
+            </span>
+            <h2
+              class="mt-3 sm:mt-4 max-w-2xl font-display text-xl sm:text-3xl lg:text-4xl font-semibold leading-tight text-ink">
+              <span class="sm:hidden">Family dining with a premium touch.</span>
+              <span class="hidden sm:inline">A polished restaurant experience that still feels comfortable for real
+                families and everyday celebrations.</span>
+            </h2>
+            <p class="hidden sm:block mt-4 max-w-2xl text-base leading-7 text-ink/72 lg:text-lg lg:leading-8">
+              Alpine combines a premium interior, chandelier lighting, lounge-style booths, and a celebration-friendly
+              rooftop mood with the kind of approachable service that makes last-minute dinner plans simple.
+            </p>
+
+            <div class="mt-4 sm:mt-6 grid gap-3 sm:gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              <article
+                class="rounded-[1.4rem] sm:rounded-[1.6rem] border border-gold/15 bg-white p-4 sm:p-5 shadow-soft">
+                <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-rust">
+                  Clean & Hygienic</p>
+                <p class="mt-2 sm:mt-3 text-xs sm:text-sm leading-5 sm:leading-7 text-ink/72">Bright interiors built for
+                  family dining.</p>
+              </article>
+              <article
+                class="rounded-[1.4rem] sm:rounded-[1.6rem] border border-gold/15 bg-white p-4 sm:p-5 shadow-soft">
+                <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-rust">
+                  Group Dining</p>
+                <p class="mt-2 sm:mt-3 text-xs sm:text-sm leading-5 sm:leading-7 text-ink/72">Comfortable booths for
+                  mixed tables.</p>
+              </article>
+              <article
+                class="rounded-[1.4rem] sm:rounded-[1.6rem] border border-gold/15 bg-white p-4 sm:p-5 shadow-soft sm:col-span-2 xl:col-span-1">
+                <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-rust">
+                  Premium Feel</p>
+                <p class="mt-2 sm:mt-3 text-xs sm:text-sm leading-5 sm:leading-7 text-ink/72">Perfect for birthdays and
+                  date nights.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights" class="bg-gradient-to-b from-cream to-sand/20 py-8 sm:py-12 lg:py-16">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div
+            class="section-reveal text-center sm:text-left sm:flex sm:flex-col sm:gap-4 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <span
+                class="inline-flex rounded-full border border-olive/10 bg-olive/10 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+                <span class="sm:hidden">Popular</span>
+                <span class="hidden sm:inline">Why Mobile Users Convert Here</span>
+              </span>
+              <h2 class="mt-3 sm:mt-4 max-w-2xl font-display text-xl sm:text-3xl lg:text-4xl font-semibold text-ink">
+                <span class="sm:hidden">Our Best Dishes</span>
+                <span class="hidden sm:inline">The fastest path from "where should we eat?" to "table booked".</span>
+              </h2>
+            </div>
+            <p class="hidden sm:block max-w-2xl text-base leading-7 text-ink/72 lg:text-lg">
+              This layout is designed to help someone on a phone decide quickly: see the vibe, browse popular dishes,
+              contact the restaurant, and confirm a table without friction.
+            </p>
+          </div>
+
+          <div id="signature-grid" class="mt-6 sm:mt-8 grid gap-4 sm:gap-5 md:grid-cols-2 xl:grid-cols-4"></div>
+        </div>
+      </section>
+
+      <section id="menu" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+        <div class="section-reveal text-center">
+          <span
+            class="inline-flex rounded-full border border-olive/10 bg-olive/10 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+            <span class="sm:hidden">Menu</span>
+            <span class="hidden sm:inline">Filterable Menu</span>
+          </span>
+          <h2 class="mt-3 sm:mt-4 font-display text-xl sm:text-3xl lg:text-4xl font-semibold text-ink">
+            <span class="sm:hidden">What You'll Love</span>
+            <span class="hidden sm:inline">One-column browsing on mobile, faster scanning on larger screens.</span>
+          </h2>
+          <p class="hidden sm:block mx-auto mt-4 max-w-3xl text-base leading-7 text-ink/72 lg:text-lg lg:leading-8">
+            Start with the full menu or jump straight to veg, non-veg, starters, mains, and beverages. The cards stay
+            full width on smaller screens so prices and labels remain easy to read.
+          </p>
+        </div>
+
+        <!-- Touch-safe chips with enough spacing for thumbs -->
+        <div class="section-reveal mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3"
+          role="tablist" aria-label="Menu categories">
+          <button type="button"
+            class="menu-chip min-h-10 sm:min-h-12 rounded-full border border-gold/20 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink transition"
+            data-filter="all" aria-pressed="true">All</button>
+          <button type="button"
+            class="menu-chip min-h-10 sm:min-h-12 rounded-full border border-gold/20 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink transition"
+            data-filter="veg" aria-pressed="false">Veg</button>
+          <button type="button"
+            class="menu-chip min-h-10 sm:min-h-12 rounded-full border border-gold/20 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink transition"
+            data-filter="non-veg" aria-pressed="false">Non-Veg</button>
+          <button type="button"
+            class="menu-chip min-h-10 sm:min-h-12 rounded-full border border-gold/20 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink transition"
+            data-filter="starters" aria-pressed="false">Starters</button>
+          <button type="button"
+            class="menu-chip min-h-10 sm:min-h-12 rounded-full border border-gold/20 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink transition"
+            data-filter="main" aria-pressed="false">Main</button>
+          <button type="button"
+            class="menu-chip min-h-10 sm:min-h-12 rounded-full border border-gold/20 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink transition"
+            data-filter="beverages" aria-pressed="false">Beverages</button>
+        </div>
+
+        <div
+          class="mt-3 sm:mt-4 flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs sm:text-sm font-semibold text-ink/75">
+          <span class="rounded-full bg-sand/60 px-3 py-1.5 sm:px-4 sm:py-2 shadow-soft">🌱 Veg</span>
+          <span class="rounded-full bg-sand/60 px-3 py-1.5 sm:px-4 sm:py-2 shadow-soft">🌶 Spicy</span>
+        </div>
+
+        <div id="menu-grid" class="mt-6 sm:mt-8 grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-2 xl:grid-cols-3"></div>
+      </section>
+
+      <section id="gallery" class="bg-gradient-to-b from-sand/15 to-cream py-8 sm:py-12 lg:py-16">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div
+            class="section-reveal text-center sm:text-left sm:flex sm:flex-col sm:gap-4 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <span
+                class="inline-flex rounded-full border border-olive/10 bg-olive/10 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+                Gallery
+              </span>
+              <h2 class="mt-3 sm:mt-4 max-w-2xl font-display text-xl sm:text-3xl lg:text-4xl font-semibold text-ink">
+                <span class="sm:hidden">See the Vibe</span>
+                <span class="hidden sm:inline">Tap any photo to open it larger without leaving the page.</span>
+              </h2>
+            </div>
+            <p class="hidden sm:block max-w-2xl text-base leading-7 text-ink/72 lg:text-lg">
+              The gallery is intentionally two columns on mobile and four on desktop so the images stay readable instead
+              of shrinking into tiny thumbnails.
+            </p>
+          </div>
+
+          <!-- Gallery starts with 2 columns on phones and expands at desktop -->
+          <div class="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+            <button type="button"
+              class="gallery-trigger section-reveal group relative col-span-2 overflow-hidden rounded-[1.5rem] border border-gold/15 bg-white shadow-soft lg:row-span-2"
+              data-image="assets/dining-hall.png" data-title="Main Dining Hall"
+              data-caption="Aligned table seating, warm lighting, and a polished family-friendly ambience.">
+              <img src="assets/dining-hall.png" alt="Main dining hall with warm lighting"
+                class="h-52 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-64 lg:h-full"
+                loading="lazy" />
+              <span
+                class="absolute inset-x-3 bottom-3 rounded-2xl bg-cream/88 px-3 py-2 text-left text-sm font-semibold text-ink shadow-soft">
+                Main Dining Hall
+              </span>
+            </button>
+
+            <button type="button"
+              class="gallery-trigger section-reveal group overflow-hidden rounded-[1.5rem] border border-gold/15 bg-white shadow-soft"
+              data-image="assets/lounge-booths.png" data-title="Luxury Booths"
+              data-caption="Soft booth seating for families, date nights, and group dinners.">
+              <img src="assets/lounge-booths.png" alt="Luxury booth seating"
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-56" loading="lazy" />
+            </button>
+
+            <button type="button"
+              class="gallery-trigger section-reveal group overflow-hidden rounded-[1.5rem] border border-gold/15 bg-white shadow-soft"
+              data-image="assets/neon-corner.png" data-title="Decor Corner"
+              data-caption="A photo-ready corner that adds personality to the dining floor.">
+              <img src="assets/neon-corner.png" alt="Decorative lighting corner"
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-56" loading="lazy" />
+            </button>
+
+            <button type="button"
+              class="gallery-trigger section-reveal group overflow-hidden rounded-[1.5rem] border border-gold/15 bg-white shadow-soft"
+              data-image="assets/bar-backdrop.png" data-title="Backlit Bar Wall"
+              data-caption="Premium detailing that gives evening bookings a more elevated feel.">
+              <img src="assets/bar-backdrop.png" alt="Bar backdrop with Alpine lighting"
+                class="h-44 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-56" loading="lazy" />
+            </button>
+
+            <button type="button"
+              class="gallery-trigger section-reveal group overflow-hidden rounded-[1.5rem] border border-gold/15 bg-white shadow-soft"
+              data-image="assets/tiger-mark.png" data-title="Alpine Emblem"
+              data-caption="Brand detail used across the restaurant’s visual identity.">
+              <img src="assets/tiger-mark.png" alt="Alpine tiger emblem"
+                class="h-44 w-full bg-gradient-to-br from-sand/60 to-gold/35 object-contain p-6 transition duration-500 group-hover:scale-105 sm:h-56"
+                loading="lazy" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+        <div class="section-reveal text-center">
+          <span
+            class="inline-flex rounded-full border border-olive/10 bg-olive/10 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+            <span class="sm:hidden">Reviews</span>
+            <span class="hidden sm:inline">Guest Impressions</span>
+          </span>
+          <h2 class="mt-3 sm:mt-4 font-display text-xl sm:text-3xl lg:text-4xl font-semibold text-ink">
+            <span class="sm:hidden">What Guests Say</span>
+            <span class="hidden sm:inline">The atmosphere feels special without becoming uncomfortable.</span>
+          </h2>
+          <p class="hidden sm:block mx-auto mt-4 max-w-3xl text-base leading-7 text-ink/72 lg:text-lg lg:leading-8">
+            Guests consistently value the clean interior, balanced ambience, and the flexibility to use Alpine for both
+            everyday dinners and special occasions.
+          </p>
+        </div>
+
+        <div class="mt-6 sm:mt-8 grid gap-3 sm:gap-4 lg:grid-cols-3">
+          <article
+            class="section-reveal rounded-[1.5rem] sm:rounded-[1.75rem] border border-gold/15 bg-white p-4 sm:p-6 shadow-soft">
+            <div class="text-gold text-sm sm:text-base">★★★★★</div>
+            <h3 class="mt-2 sm:mt-3 font-display text-lg sm:text-3xl font-semibold text-ink">Family Dinner</h3>
+            <p class="mt-2 sm:mt-3 text-sm sm:text-base leading-6 sm:leading-7 text-ink/72">Clean setup, calm lighting,
+              comfortable for all ages.</p>
+          </article>
+          <article
+            class="section-reveal rounded-[1.5rem] sm:rounded-[1.75rem] border border-gold/15 bg-white p-4 sm:p-6 shadow-soft">
+            <div class="text-gold text-sm sm:text-base">★★★★★</div>
+            <h3 class="mt-2 sm:mt-3 font-display text-lg sm:text-3xl font-semibold text-ink">Celebration Night</h3>
+            <p class="mt-2 sm:mt-3 text-sm sm:text-base leading-6 sm:leading-7 text-ink/72">Booth seating makes
+              birthdays and groups memorable.</p>
+          </article>
+          <article
+            class="section-reveal rounded-[1.5rem] sm:rounded-[1.75rem] border border-gold/15 bg-white p-4 sm:p-6 shadow-soft">
+            <div class="text-gold text-sm sm:text-base">★★★★★</div>
+            <h3 class="mt-2 sm:mt-3 font-display text-lg sm:text-3xl font-semibold text-ink">Couples & Meetups</h3>
+            <p class="mt-2 sm:mt-3 text-sm sm:text-base leading-6 sm:leading-7 text-ink/72">Polished atmosphere for
+              dates that stays approachable.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="reservation" class="bg-gradient-to-b from-ink to-rust py-8 sm:py-12 lg:py-16">
+        <div class="mx-auto grid max-w-7xl gap-5 sm:gap-6 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8 lg:px-8">
+          <div class="section-reveal rounded-[1.75rem] sm:rounded-[2rem] bg-white/8 p-5 sm:p-8 text-white shadow-lift">
+            <span
+              class="inline-flex rounded-full bg-white/12 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-sand">
+              <span class="sm:hidden">Reserve</span>
+              <span class="hidden sm:inline">Reserve from your phone</span>
+            </span>
+            <h2 class="mt-3 sm:mt-4 max-w-xl font-display text-xl sm:text-3xl lg:text-4xl font-semibold">
+              <span class="sm:hidden">Book Your Table</span>
+              <span class="hidden sm:inline">A quick form that opens WhatsApp with your details already filled
+                in.</span>
+            </h2>
+            <p class="hidden sm:block mt-4 max-w-xl text-base leading-7 text-white/78 lg:text-lg lg:leading-8">
+              This works well for same-day plans, family dinners, birthdays, and group outings. Fill the form once,
+              review your message, and send it directly to the restaurant.
+            </p>
+
+            <div class="hidden sm:mt-6 sm:grid gap-4">
+              <div class="rounded-[1.5rem] bg-white/10 p-4">
+                <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-sand">Best for</p>
+                <p class="mt-2 text-sm leading-7 text-white/75">Family meals, birthday tables, casual rooftop evenings,
+                  and mixed-group dining plans.</p>
+              </div>
+              <div class="rounded-[1.5rem] bg-white/10 p-4">
+                <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-sand">Fastest route</p>
+                <p class="mt-2 text-sm leading-7 text-white/75">Tap the sticky CTA below, or fill the form if you want
+                  to include your date, time, and guest count.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-width, large fields so form use stays comfortable on phones -->
+          <div class="section-reveal rounded-[2rem] bg-cream p-5 shadow-lift sm:p-8">
+            <form id="reservation-form" class="grid gap-4 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="name" class="mb-2 block text-sm font-bold text-ink">Name</label>
+                <input id="name" name="name" type="text" required placeholder="Your full name"
+                  class="min-h-12 w-full rounded-2xl border border-ink/10 bg-white px-4 py-3.5 text-base text-ink outline-none transition focus:border-rust/40 focus:ring-4 focus:ring-rust/10" />
+              </div>
+              <div>
+                <label for="phone" class="mb-2 block text-sm font-bold text-ink">Phone</label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" required placeholder="+91 98xxxxxxx"
+                  class="min-h-12 w-full rounded-2xl border border-ink/10 bg-white px-4 py-3.5 text-base text-ink outline-none transition focus:border-rust/40 focus:ring-4 focus:ring-rust/10" />
+              </div>
+              <div>
+                <label for="guests" class="mb-2 block text-sm font-bold text-ink">Guests</label>
+                <input id="guests" name="guests" type="number" min="1" max="50" required placeholder="4"
+                  class="min-h-12 w-full rounded-2xl border border-ink/10 bg-white px-4 py-3.5 text-base text-ink outline-none transition focus:border-rust/40 focus:ring-4 focus:ring-rust/10" />
+              </div>
+              <div>
+                <label for="date" class="mb-2 block text-sm font-bold text-ink">Date</label>
+                <input id="date" name="date" type="date" required
+                  class="min-h-12 w-full rounded-2xl border border-ink/10 bg-white px-4 py-3.5 text-base text-ink outline-none transition focus:border-rust/40 focus:ring-4 focus:ring-rust/10" />
+              </div>
+              <div>
+                <label for="time" class="mb-2 block text-sm font-bold text-ink">Time</label>
+                <input id="time" name="time" type="time" required
+                  class="min-h-12 w-full rounded-2xl border border-ink/10 bg-white px-4 py-3.5 text-base text-ink outline-none transition focus:border-rust/40 focus:ring-4 focus:ring-rust/10" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="occasion" class="mb-2 block text-sm font-bold text-ink">Occasion</label>
+                <input id="occasion" name="occasion" type="text" placeholder="Family dinner / Birthday / Rooftop plan"
+                  class="min-h-12 w-full rounded-2xl border border-ink/10 bg-white px-4 py-3.5 text-base text-ink outline-none transition focus:border-rust/40 focus:ring-4 focus:ring-rust/10" />
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit"
+                  class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] text-white shadow-soft transition hover:bg-rust">
+                  Confirm on WhatsApp
+                </button>
+              </div>
+            </form>
+            <p id="reservation-note" class="mt-4 text-sm font-medium text-ink/70">
+              Your details will open in WhatsApp with a ready-to-send reservation message.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+        <div
+          class="section-reveal text-center sm:text-left sm:flex sm:flex-col sm:gap-4 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <span
+              class="inline-flex rounded-full border border-olive/10 bg-olive/10 px-3 py-1.5 sm:px-4 sm:py-2 text-[0.6rem] sm:text-[0.68rem] font-extrabold uppercase tracking-[0.2em] sm:tracking-[0.24em] text-olive">
+              <span class="sm:hidden">Visit</span>
+              <span class="hidden sm:inline">Contact & Visit</span>
+            </span>
+            <h2 class="mt-3 sm:mt-4 max-w-2xl font-display text-xl sm:text-3xl lg:text-4xl font-semibold text-ink">
+              <span class="sm:hidden">Find Us</span>
+              <span class="hidden sm:inline">Easy to call, easy to find, and easy to share with the group chat.</span>
+            </h2>
+          </div>
+          <div class="grid w-full gap-2 sm:gap-3 sm:w-auto sm:grid-cols-2">
+            <a href="tel:+917970725222"
+              class="inline-flex min-h-11 sm:min-h-12 items-center justify-center rounded-full border border-ink/10 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-ink shadow-soft transition hover:border-rust/30 hover:text-rust">
+              <span class="sm:hidden">Call</span>
+              <span class="hidden sm:inline">Click to Call</span>
+            </a>
+            <a href="https://wa.me/917970725222?text=Hello%20Alpine%20Restaurant%20%26%20Rooftop%2C%20I%20want%20to%20book%20a%20table."
+              class="inline-flex min-h-11 sm:min-h-12 items-center justify-center rounded-full bg-ink px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-extrabold text-white shadow-soft transition hover:bg-rust"
+              target="_blank" rel="noopener">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-8 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+          <div class="section-reveal overflow-hidden rounded-[2rem] border border-gold/15 bg-white shadow-soft">
+            <iframe title="Google map showing Alpine Restaurant & Rooftop"
+              src="https://www.google.com/maps?q=Alpine%20Restaurant%20%26%20Rooftop%2C%201st%20Floor%2C%20Meera%20Complex%2C%20PC%20Colony%2C%20Near%20Chandan%20Automobile%2C%20Kankarbagh%2C%20Patna&z=15&output=embed"
+              class="h-[18rem] w-full border-0 sm:h-[24rem]" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <div class="section-reveal grid gap-4">
+            <article class="rounded-[1.6rem] border border-gold/15 bg-white p-5 shadow-soft">
+              <p class="text-[0.68rem] font-extrabold uppercase tracking-[0.24em] text-olive">Address</p>
+              <p class="mt-3 text-base leading-7 text-ink/75">
+                1st Floor, Meera Complex, PC Colony, Near Chandan Automobile, Kankarbagh, Patna
+              </p>
+            </article>
+            <article class="rounded-[1.6rem] border border-gold/15 bg-white p-5 shadow-soft">
+              <p class="text-[0.68rem] font-extrabold uppercase tracking-[0.24em] text-olive">Call & WhatsApp</p>
+              <a href="tel:+917970725222"
+                class="mt-3 block text-2xl font-extrabold text-ink transition hover:text-rust">+91 79707 25222</a>
+              <p class="mt-2 text-sm leading-7 text-ink/70">Best for quick reservation checks, celebration planning, and
+                instant table confirmation.</p>
+            </article>
+            <article class="rounded-[1.6rem] border border-gold/15 bg-white p-5 shadow-soft">
+              <p class="text-[0.68rem] font-extrabold uppercase tracking-[0.24em] text-olive">Cuisine & Hours</p>
+              <p class="mt-3 text-base leading-7 text-ink/75">Chinese, Biryani, North Indian, Continental</p>
+              <p class="text-base leading-7 text-ink/75">Daily: 12:30 PM to 11:30 PM</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-gold/15 bg-gradient-to-b from-sand/25 to-cream">
+      <div
+        class="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-8 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+        <div>
+          <p class="font-display text-3xl font-semibold text-ink">Alpine Restaurant & Rooftop</p>
+          <p class="mt-2 max-w-xl text-sm leading-7 text-ink/68">
+            Premium family dining, rooftop ambience, and a phone-first booking journey built for quick decisions.
+          </p>
+        </div>
+        <div class="flex flex-col gap-4">
+          <div class="flex flex-wrap gap-4 text-sm font-bold text-ink/72">
+            <a href="#about" class="transition hover:text-rust">About</a>
+            <a href="#menu" class="transition hover:text-rust">Menu</a>
+            <a href="#gallery" class="transition hover:text-rust">Gallery</a>
+            <a href="#reservation" class="transition hover:text-rust">Reserve</a>
+            <a href="#contact" class="transition hover:text-rust">Contact</a>
+          </div>
+          <p class="text-xs font-medium text-ink/50">© SR Agency. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky bottom conversion bar for thumb-friendly mobile actions -->
+    <div class="fixed inset-x-3 bottom-3 z-40 md:hidden">
+      <div
+        class="grid grid-cols-2 gap-2 rounded-[1.5rem] border border-white/70 bg-cream/92 p-2 shadow-lift backdrop-blur-md">
+        <a href="tel:+917970725222"
+          class="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/10 bg-white px-4 py-3 text-sm font-extrabold text-ink">
+          Call Now
+        </a>
+        <a href="https://wa.me/917970725222?text=Hello%20Alpine%20Restaurant%20%26%20Rooftop%2C%20I%20want%20to%20book%20a%20table."
+          class="inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-4 py-3 text-sm font-extrabold text-white"
+          target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Lightweight gallery modal keeps users on-page instead of opening new tabs -->
+    <div id="gallery-modal"
+      class="pointer-events-none fixed inset-0 z-[70] bg-ink/70 opacity-0 transition duration-300">
+      <div class="flex min-h-full items-end justify-center p-3 sm:items-center sm:p-6">
+        <div id="gallery-panel"
+          class="w-full max-w-3xl translate-y-8 overflow-hidden rounded-[1.75rem] bg-cream opacity-0 shadow-lift transition duration-300"
+          role="dialog" aria-modal="true" aria-labelledby="gallery-title">
+          <div class="flex items-start justify-between gap-4 p-4 sm:p-5">
+            <div>
+              <h3 id="gallery-title" class="font-display text-2xl font-semibold text-ink sm:text-3xl">Gallery</h3>
+              <p id="gallery-caption" class="mt-1 text-sm leading-6 text-ink/72"></p>
+            </div>
+            <button id="gallery-close" type="button"
+              class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-ink/10 bg-white text-ink"
+              aria-label="Close image">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            </button>
+          </div>
+          <div class="px-4 pb-4 sm:px-5 sm:pb-5">
+            <img id="gallery-image" src="" alt="" class="max-h-[72vh] w-full rounded-[1.5rem] object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const signatureDishes = [
+      {
+        name: "Paneer Tikka Royale",
+        price: "Rs 349",
+        description: "Smoky paneer starter that works beautifully for mixed-family tables and fast repeat orders.",
+        tags: ["Veg", "Popular"],
+        image: "assets/neon-corner.png",
+      },
+      {
+        name: "Chicken Lollipop",
+        price: "Rs 389",
+        description: "A crisp, spicy favourite that keeps group tables engaged from the first order onward.",
+        tags: ["Non-Veg", "Starter"],
+        image: "assets/bar-backdrop.png",
+      },
+      {
+        name: "Alpine Special Biryani",
+        price: "Rs 479",
+        description: "Rich, aromatic biryani for shared meals, celebrations, and larger appetite tables.",
+        tags: ["Main", "Best Seller"],
+        image: "assets/dining-hall.png",
+      },
+      {
+        name: "Virgin Mojito",
+        price: "Rs 149",
+        description: "A light, refreshing beverage that balances heavier mains and rooftop evening plans.",
+        tags: ["Beverage", "Refresh"],
+        image: "assets/lounge-booths.png",
+      },
+    ];
+
+    const menuItems = [
+      {
+        name: "Paneer Tikka Royale",
+        description: "Tandoor-finished paneer with smoked peppers and mint chutney.",
+        price: "Rs 349",
+        tags: ["veg", "starters"],
+        veg: true,
+        spicy: false,
+      },
+      {
+        name: "Crispy Chilli Potato",
+        description: "Crunchy potato fingers tossed in a sweet-spicy glaze.",
+        price: "Rs 279",
+        tags: ["veg", "starters"],
+        veg: true,
+        spicy: true,
+      },
+      {
+        name: "Veg Manchurian",
+        description: "Soft vegetable dumplings in a glossy Indo-Chinese sauce.",
+        price: "Rs 299",
+        tags: ["veg", "main"],
+        veg: true,
+        spicy: true,
+      },
+      {
+        name: "Chicken Lollipop",
+        description: "A signature starter with bold seasoning and crisp texture.",
+        price: "Rs 389",
+        tags: ["non-veg", "starters"],
+        veg: false,
+        spicy: true,
+      },
+      {
+        name: "Butter Chicken",
+        description: "Creamy tomato gravy with tender chicken, ideal for shared dining.",
+        price: "Rs 449",
+        tags: ["non-veg", "main"],
+        veg: false,
+        spicy: false,
+      },
+      {
+        name: "Alpine Special Biryani",
+        description: "Fragrant layered biryani with slow-cooked spices and rich aroma.",
+        price: "Rs 479",
+        tags: ["non-veg", "main"],
+        veg: false,
+        spicy: true,
+      },
+      {
+        name: "Paneer Lababdar",
+        description: "Silky tomato-cashew gravy balanced for family-style meals.",
+        price: "Rs 379",
+        tags: ["veg", "main"],
+        veg: true,
+        spicy: false,
+      },
+      {
+        name: "Hakka Noodles",
+        description: "Classic wok-tossed noodles available for easy table sharing.",
+        price: "Rs 299",
+        tags: ["veg", "main"],
+        veg: true,
+        spicy: false,
+      },
+      {
+        name: "Fresh Lime Soda",
+        description: "A bright refresher to balance rich meals and rooftop evenings.",
+        price: "Rs 119",
+        tags: ["beverages", "veg"],
+        veg: true,
+        spicy: false,
+      },
+      {
+        name: "Virgin Mojito",
+        description: "Minty, chilled, and perfect alongside starters and grills.",
+        price: "Rs 149",
+        tags: ["beverages", "veg"],
+        veg: true,
+        spicy: false,
+      },
+      {
+        name: "Chilli Chicken",
+        description: "Bold Indo-Chinese favourite with crisp edges and peppery sauce.",
+        price: "Rs 399",
+        tags: ["non-veg", "starters"],
+        veg: false,
+        spicy: true,
+      },
+      {
+        name: "Malai Kofta",
+        description: "Soft kofta in a rich gravy for guests who prefer softer spice.",
+        price: "Rs 369",
+        tags: ["veg", "main"],
+        veg: true,
+        spicy: false,
+      },
+    ];
+
+    const signatureGrid = document.getElementById("signature-grid");
+    const menuGrid = document.getElementById("menu-grid");
+    const filterButtons = document.querySelectorAll(".menu-chip");
+    const menuToggle = document.getElementById("menu-toggle");
+    const menuClose = document.getElementById("menu-close");
+    const drawerBackdrop = document.getElementById("drawer-backdrop");
+    const drawerRoot = document.getElementById("drawer-root");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+    const mobileLinks = document.querySelectorAll(".mobile-link");
+    const reservationForm = document.getElementById("reservation-form");
+    const reservationNote = document.getElementById("reservation-note");
+    const reservationDateInput = document.getElementById("date");
+    const reservationTimeInput = document.getElementById("time");
+    const galleryTriggers = document.querySelectorAll(".gallery-trigger");
+    const galleryModal = document.getElementById("gallery-modal");
+    const galleryPanel = document.getElementById("gallery-panel");
+    const galleryImage = document.getElementById("gallery-image");
+    const galleryTitle = document.getElementById("gallery-title");
+    const galleryCaption = document.getElementById("gallery-caption");
+    const galleryClose = document.getElementById("gallery-close");
+
+    let revealObserver;
+
+    const setDrawerState = (isOpen) => {
+      document.body.classList.toggle("menu-open", isOpen);
+      drawerRoot.classList.toggle("drawer-open", isOpen);
+      drawerRoot.classList.toggle("pointer-events-none", !isOpen);
+      drawerRoot.classList.toggle("pointer-events-auto", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      mobileDrawer.setAttribute("aria-hidden", String(!isOpen));
+    };
+
+    const openGallery = ({ image, title, caption, alt }) => {
+      galleryImage.src = image;
+      galleryImage.alt = alt || title;
+      galleryTitle.textContent = title;
+      galleryCaption.textContent = caption;
+      document.body.classList.add("modal-open");
+      document.body.classList.add("gallery-open");
+    };
+
+    const closeGallery = () => {
+      document.body.classList.remove("modal-open");
+      document.body.classList.remove("gallery-open");
+    };
+
+    const observeReveals = (root = document) => {
+      if (!revealObserver) return;
+      root.querySelectorAll(".section-reveal").forEach((element) => {
+        revealObserver.observe(element);
+      });
+    };
+
+    const renderSignatureDishes = () => {
+      signatureGrid.innerHTML = signatureDishes
+        .map(
+          (dish) => `
+              <article class="section-reveal overflow-hidden rounded-[1.75rem] border border-gold/15 bg-white shadow-soft">
+                <div class="overflow-hidden">
+                  <img src="${dish.image}" alt="${dish.name}" class="h-52 w-full object-cover" loading="lazy" />
+                </div>
+                <div class="p-5">
+                  <div class="flex flex-wrap gap-2 text-[0.68rem] font-extrabold uppercase tracking-[0.18em] text-olive">
+                    ${dish.tags.map((tag) => `<span class="rounded-full bg-olive/10 px-3 py-1 text-olive">${tag}</span>`).join("")}
+                  </div>
+                  <div class="mt-4 flex flex-col gap-3">
+                    <div class="flex items-start justify-between gap-4">
+                      <h3 class="font-display text-2xl font-semibold text-ink sm:text-3xl">${dish.name}</h3>
+                      <span class="rounded-full bg-gradient-to-r from-ink to-rust px-3 py-1.5 text-sm font-extrabold text-white">${dish.price}</span>
+                    </div>
+                    <p class="text-sm leading-7 text-ink/72">${dish.description}</p>
+                  </div>
+                </div>
+              </article>
+            `
+        )
+        .join("");
+
+      observeReveals(signatureGrid);
+    };
+
+    let currentFilter = "all";
+    let showAllMobile = false;
+
+    const renderMenu = (filter = "all", limitMobile = true) => {
+      currentFilter = filter;
+      const allItems = filter === "all" ? menuItems : menuItems.filter((item) => item.tags.includes(filter));
+      const isMobile = window.innerWidth < 640;
+      const shouldLimit = isMobile && limitMobile && !showAllMobile;
+      const displayItems = shouldLimit ? allItems.slice(0, 8) : allItems;
+      const hasMore = allItems.length > 8;
+
+      const cardsHtml = displayItems
+        .map(
+          (item) => `
+              <article class="rounded-[1.25rem] sm:rounded-[1.6rem] border border-gold/15 bg-white p-3 sm:p-5 shadow-soft transition hover:-translate-y-1 hover:shadow-lift flex flex-col">
+                <div class="flex flex-col gap-2 sm:gap-4 flex-1">
+                  <div class="flex flex-col gap-1 sm:gap-2">
+                    <div class="flex flex-wrap items-center gap-1 sm:gap-2">
+                      <h3 class="font-display text-base sm:text-2xl font-semibold text-ink leading-tight">${item.name}</h3>
+                      ${item.veg ? '<span class="rounded-full bg-olive/10 px-2 py-0.5 sm:px-3 sm:py-1 text-[0.65rem] sm:text-xs font-bold text-olive shrink-0">🌱</span>' : ""}
+                      ${item.spicy ? '<span class="rounded-full bg-rust/10 px-2 py-0.5 sm:px-3 sm:py-1 text-[0.65rem] sm:text-xs font-bold text-rust shrink-0">🌶</span>' : ""}
+                    </div>
+                    <p class="text-xs sm:text-sm leading-4 sm:leading-7 text-ink/72 line-clamp-2 sm:line-clamp-none">${item.description}</p>
+                  </div>
+                  <div class="mt-auto pt-2 sm:pt-0 flex items-center justify-between gap-2">
+                    <div class="flex flex-wrap gap-1 sm:gap-2">
+                      ${item.tags
+              .map(
+                (tag) =>
+                  `<span class="rounded-full border border-gold/15 bg-cream px-2 py-0.5 sm:px-3 sm:py-1 text-[0.6rem] sm:text-[0.68rem] font-bold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-ink/72">${tag}</span>`
+              )
+              .join("")}
+                    </div>
+                    <span class="shrink-0 rounded-full bg-gradient-to-r from-ink to-rust px-2.5 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm font-extrabold text-white">${item.price}</span>
+                  </div>
+                </div>
+              </article>
+            `
+        )
+        .join("");
+
+      const viewAllBtn = (shouldLimit && hasMore) ? `
+        <button id="view-all-btn" type="button" class="col-span-2 mt-2 inline-flex min-h-11 items-center justify-center rounded-full border border-gold/30 bg-sand/50 px-5 py-3 text-sm font-bold text-ink transition hover:bg-sand">
+          View All ${allItems.length} Dishes
+        </button>
+      ` : '';
+
+      const showLessBtn = (!shouldLimit && isMobile && hasMore) ? `
+        <button id="show-less-btn" type="button" class="col-span-2 mt-2 inline-flex min-h-11 items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-bold text-ink transition hover:bg-cream">
+          Show Less
+        </button>
+      ` : '';
+
+      menuGrid.innerHTML = cardsHtml + viewAllBtn + showLessBtn;
+
+      // Attach event listeners
+      const viewAllBtnEl = document.getElementById("view-all-btn");
+      const showLessBtnEl = document.getElementById("show-less-btn");
+
+      if (viewAllBtnEl) {
+        viewAllBtnEl.addEventListener("click", () => {
+          showAllMobile = true;
+          renderMenu(currentFilter, false);
+        });
+      }
+
+      if (showLessBtnEl) {
+        showLessBtnEl.addEventListener("click", () => {
+          showAllMobile = false;
+          renderMenu(currentFilter, true);
+          document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
+        });
+      }
+    };
+
+    renderSignatureDishes();
+    renderMenu();
+
+    // Pre-fill the booking form for faster mobile conversions and prevent past-date selection.
+    const now = new Date();
+    const today = [
+      now.getFullYear(),
+      String(now.getMonth() + 1).padStart(2, "0"),
+      String(now.getDate()).padStart(2, "0"),
+    ].join("-");
+    reservationDateInput.min = today;
+    reservationDateInput.value = today;
+
+    const nextHour = new Date(now.getTime() + 60 * 60 * 1000);
+    nextHour.setMinutes(0, 0, 0);
+    const suggestedTime = `${String(nextHour.getHours()).padStart(2, "0")}:${String(nextHour.getMinutes()).padStart(2, "0")}`;
+    reservationTimeInput.value = suggestedTime;
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        filterButtons.forEach((chip) => chip.setAttribute("aria-pressed", "false"));
+        button.setAttribute("aria-pressed", "true");
+        showAllMobile = false; // Reset when changing filters
+        renderMenu(button.dataset.filter, true);
+      });
+    });
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      setDrawerState(!isOpen);
+    });
+
+    menuClose.addEventListener("click", () => setDrawerState(false));
+    drawerBackdrop.addEventListener("click", () => setDrawerState(false));
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => setDrawerState(false));
+    });
+
+    galleryTriggers.forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const image = trigger.dataset.image;
+        const title = trigger.dataset.title;
+        const caption = trigger.dataset.caption;
+        const alt = trigger.querySelector("img")?.alt || title;
+        openGallery({ image, title, caption, alt });
+      });
+    });
+
+    galleryClose.addEventListener("click", closeGallery);
+    galleryModal.addEventListener("click", (event) => {
+      if (!galleryPanel.contains(event.target)) {
+        closeGallery();
+      }
+    });
+
+    reservationForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const formData = new FormData(reservationForm);
+      const name = formData.get("name");
+      const phone = formData.get("phone");
+      const guests = formData.get("guests");
+      const date = formData.get("date");
+      const time = formData.get("time");
+      const occasion = formData.get("occasion");
+
+      const message =
+        "Hello Alpine Restaurant & Rooftop,%0A%0AI would like to reserve a table.%0A" +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `Guests: ${encodeURIComponent(guests)}%0A` +
+        `Date: ${encodeURIComponent(date)}%0A` +
+        `Time: ${encodeURIComponent(time)}%0A` +
+        `Occasion: ${encodeURIComponent(occasion || "General dining")}%0A%0A` +
+        "Please confirm availability.";
+
+      reservationNote.textContent = "Opening WhatsApp with your reservation details...";
+      window.open(`https://wa.me/917970725222?text=${message}`, "_blank", "noopener");
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        setDrawerState(false);
+        closeGallery();
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth >= 1024) {
+        setDrawerState(false);
+      }
+    });
+
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    observeReveals();
+  </script>
+</body>
+
+</html>
